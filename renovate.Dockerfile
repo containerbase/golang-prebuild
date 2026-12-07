@@ -6,8 +6,10 @@
 # makes lint happy
 FROM scratch
 
+# EOL: TBD
 # renovate: datasource=docker depName=golang
-ENV GO_VERSION=1.21.13
+ENV GO_VERSION=1.26.11
 
+# EOL: TBD
 # renovate: datasource=docker depName=golang
-ENV GO_VERSION=1.22.12
+ENV GO_VERSION=1.27.4
